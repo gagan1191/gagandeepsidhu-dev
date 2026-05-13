@@ -1,0 +1,156 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="About" description="Staff Platform Engineer with 12+ years in AWS, Kubernetes, Terraform, and fintech SaaS platforms.">
+  <div class="container">
+
+    <section class="intro">
+      <p class="eyebrow">About</p>
+      <h1>Gagandeep Sidhu</h1>
+      <p>Staff Platform Engineer with 12+ years of experience designing, modernizing, and operating AWS-based infrastructure platforms across fintech and SaaS. Based in Mission, BC — open to US remote opportunities.</p>
+      <p>I work at the intersection of platform engineering, reliability, and cloud economics. Right now that means leading platform modernization at Nomis Solutions — cutting deployment times from 2 hours to under 4 minutes, reducing cloud spend by ~25%, and shipping AI-powered tooling on AWS Bedrock.</p>
+    </section>
+
+    <hr />
+
+    <section class="experience">
+      <p class="section-label">Experience</p>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <p class="job-title">Staff Platform Engineer</p>
+            <p class="job-company">Nomis Solutions — Canada Remote</p>
+          </div>
+          <span class="job-date">Nov 2022 – Present</span>
+        </div>
+        <ul class="job-bullets">
+          <li>Architected and operated AWS platform infrastructure supporting fintech banking products across ECS and Kubernetes environments.</li>
+          <li>Led migration of legacy EC2-based deployments to ECS-driven pipelines, cutting release cycles from ~2 hours to under 4 minutes.</li>
+          <li>Designed production-grade EKS platform with private cluster patterns, IRSA, managed node groups, and GitOps delivery via ArgoCD and Argo Rollouts.</li>
+          <li>Built reusable Terraform modules for ECS, EKS, ECR, networking, IAM, and security controls.</li>
+          <li>Redesigned a multi-tenant optimization service using SQS-based async communication — enabling ~70% infrastructure cost savings on optimized workloads.</li>
+          <li>Built an AI-powered troubleshooting assistant using Agno to inspect MongoDB, environment variables, and application dependencies.</li>
+          <li>Implemented SOC 2-aligned controls including CloudTrail auditing, IAM least-privilege policies, and secrets management hardening.</li>
+          <li>Led CenturyLink-to-AWS migration with MongoDB replica-set failover — zero data loss.</li>
+          <li>Built observability workflows with CloudWatch, Sumo Logic, Prometheus, and Grafana — contributing to ~25% MTTR reduction.</li>
+          <li>Integrated Amazon Bedrock to enable LLM-based platform workflows and early AI features.</li>
+          <li>Mentored engineers on Kubernetes, Terraform, and AWS platform engineering best practices.</li>
+          <li>Received 6 Bold Awards across 10 quarters for platform modernization, security, and reliability.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <p class="job-title">Team Lead DevOps</p>
+            <p class="job-company">Pepper Content</p>
+          </div>
+          <span class="job-date">Dec 2021 – Jun 2022</span>
+        </div>
+        <ul class="job-bullets">
+          <li>Led DevOps and cloud infrastructure strategy for a microservices platform on AWS (ECS, Lambda, SQS).</li>
+          <li>Built and improved CI/CD pipelines using GitHub Actions and Jenkins.</li>
+          <li>Introduced Terraform-based provisioning to reduce configuration drift.</li>
+          <li>Implemented centralized logging with ELK stack for operational visibility.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <p class="job-title">Senior Site Reliability Engineer</p>
+            <p class="job-company">Mindtickle</p>
+          </div>
+          <span class="job-date">Sep 2020 – Feb 2021</span>
+        </div>
+        <ul class="job-bullets">
+          <li>Defined SLI/SLO-driven reliability practices for distributed systems in production.</li>
+          <li>Built monitoring and alerting with Datadog, Prometheus, and Sumo Logic.</li>
+          <li>Led incident response, root cause analysis, and follow-up reliability improvements.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <p class="job-title">Lead DevOps Engineer</p>
+            <p class="job-company">Sentieo India Pvt Ltd</p>
+          </div>
+          <span class="job-date">Jun 2016 – Sep 2020</span>
+        </div>
+        <ul class="job-bullets">
+          <li>Designed and managed MongoDB infrastructure for financial analytics workloads.</li>
+          <li>Built CI/CD pipelines with Jenkins and monitoring with Datadog, ELK, and Nagios.</li>
+          <li>Mentored a team of 4 DevOps engineers on operational practices.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <p class="job-title">Earlier roles</p>
+            <p class="job-company">Safaltek Software · Syniverse Technologies</p>
+          </div>
+          <span class="job-date">2012 – 2016</span>
+        </div>
+      </div>
+    </section>
+
+    <hr />
+
+    <section class="certs">
+      <p class="section-label">Certifications</p>
+      <div class="cert-list">
+        <span class="cert">Red Hat Certified Engineer (RHCE)</span>
+        <span class="cert">MongoDB Certified DBA</span>
+      </div>
+    </section>
+
+    <hr />
+
+    <section class="education">
+      <p class="section-label">Education</p>
+      <p class="edu-degree">Bachelor of Technology, Computer Science</p>
+      <p class="edu-school">Lovely Professional University · 2012</p>
+    </section>
+
+    <hr />
+
+    <section class="contact">
+      <p class="section-label">Get in touch</p>
+      <p>Open to Staff / Principal platform engineering roles — especially US remote. Reach me at <a href="mailto:gagan6011@gmail.com">gagan6011@gmail.com</a> or on <a href="https://linkedin.com/in/gagandeep-sidhu-3898b234" target="_blank" rel="noopener">LinkedIn</a>.</p>
+    </section>
+
+  </div>
+</Layout>
+
+<style>
+  .container { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  .intro { padding: 80px 0 56px; }
+  .eyebrow { font-size: 12px; color: #999; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 16px; }
+  h1 { font-size: 28px; font-weight: 500; color: #111; margin-bottom: 20px; }
+  .intro p { font-size: 15px; color: #555; line-height: 1.8; max-width: 600px; margin-bottom: 16px; }
+  hr { border: none; border-top: 1px solid #f0f0f0; margin: 0; }
+  .section-label { font-size: 11px; color: #bbb; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 28px; }
+  .experience { padding: 40px 0; display: flex; flex-direction: column; gap: 40px; }
+  .job-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 16px; gap: 16px; }
+  .job-title { font-size: 15px; font-weight: 500; color: #111; margin-bottom: 4px; }
+  .job-company { font-size: 13px; color: #888; }
+  .job-date { font-size: 12px; color: #bbb; white-space: nowrap; padding-top: 2px; }
+  .job-bullets { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+  .job-bullets li { font-size: 14px; color: #555; line-height: 1.65; padding-left: 16px; position: relative; }
+  .job-bullets li::before { content: '–'; position: absolute; left: 0; color: #ccc; }
+  .certs { padding: 40px 0; }
+  .cert-list { display: flex; flex-wrap: wrap; gap: 8px; }
+  .cert { font-size: 13px; color: #555; background: #f7f7f7; padding: 6px 14px; border-radius: 999px; border: 1px solid #efefef; }
+  .education { padding: 40px 0; }
+  .edu-degree { font-size: 15px; font-weight: 500; color: #111; margin-bottom: 6px; }
+  .edu-school { font-size: 13px; color: #888; }
+  .contact { padding: 40px 0 72px; }
+  .contact p { font-size: 15px; color: #555; line-height: 1.7; }
+  .contact a { color: #111; border-bottom: 1px solid #e5e5e5; }
+  .contact a:hover { border-color: #111; }
+  @media (max-width: 600px) { .job-header { flex-direction: column; } }
+</style>

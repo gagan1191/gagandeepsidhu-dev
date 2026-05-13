@@ -1,0 +1,120 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Home">
+  <div class="container">
+
+    <section class="hero">
+      <p class="eyebrow">Staff Platform Engineer · Mission, BC</p>
+      <h1>Building reliable platforms at scale.</h1>
+      <p class="intro">
+        12+ years designing and operating AWS infrastructure across fintech and SaaS.
+        Currently at Nomis Solutions — focused on platform modernization, cloud cost optimization,
+        SOC 2 compliance, and AI-powered tooling.
+      </p>
+      <div class="cta">
+        <a href="/about" class="btn-primary">About me</a>
+        <a href="/blog" class="btn-secondary">Read the blog</a>
+      </div>
+    </section>
+
+    <hr />
+
+    <section class="impact">
+      <p class="section-label">Platform impact</p>
+      <div class="impact-grid">
+        <div class="impact-item">
+          <span class="impact-number">~25%</span>
+          <span class="impact-desc">reduction in cloud infrastructure spend</span>
+        </div>
+        <div class="impact-item">
+          <span class="impact-number">2h → 4min</span>
+          <span class="impact-desc">deployment time after CI/CD modernization</span>
+        </div>
+        <div class="impact-item">
+          <span class="impact-number">~70%</span>
+          <span class="impact-desc">infra cost savings on optimized workloads</span>
+        </div>
+        <div class="impact-item">
+          <span class="impact-number">~25%</span>
+          <span class="impact-desc">reduction in MTTR via observability improvements</span>
+        </div>
+      </div>
+    </section>
+
+    <hr />
+
+    <section class="skills-section">
+      <p class="section-label">Stack</p>
+      <div class="skills">
+        <span class="skill">AWS</span>
+        <span class="skill">Terraform</span>
+        <span class="skill">Kubernetes / EKS</span>
+        <span class="skill">ECS</span>
+        <span class="skill">ArgoCD</span>
+        <span class="skill">Helm</span>
+        <span class="skill">GitHub Actions</span>
+        <span class="skill">Jenkins</span>
+        <span class="skill">Datadog</span>
+        <span class="skill">Prometheus</span>
+        <span class="skill">Grafana</span>
+        <span class="skill">PostgreSQL</span>
+        <span class="skill">MongoDB</span>
+        <span class="skill">Redis</span>
+        <span class="skill">Docker</span>
+        <span class="skill">Amazon Bedrock</span>
+      </div>
+    </section>
+
+    <hr />
+
+    <section class="writing">
+      <p class="section-label">Writing</p>
+      <div class="posts">
+        <a href="https://medium.com/@gagan6011/the-last-decision-youll-make-alone-74f0cc3f4100" target="_blank" rel="noopener" class="post">
+          <span class="post-title">The last decision you'll make alone</span>
+          <span class="post-meta">May 2026 ↗</span>
+        </a>
+        <a href="https://medium.com/@gagan6011/building-an-ai-powered-root-cause-analysis-tool-using-aws-native-services-and-agno-849fb68d5026" target="_blank" rel="noopener" class="post">
+          <span class="post-title">Building an AI-powered root cause analysis tool using AWS and Agno</span>
+          <span class="post-meta">Apr 2026 ↗</span>
+        </a>
+        <a href="https://medium.com/@gagan6011/turn-natural-language-into-mongodb-queries-with-ai-e3761e03064a" target="_blank" rel="noopener" class="post">
+          <span class="post-title">Turn natural language into MongoDB queries with AI</span>
+          <span class="post-meta">2024 ↗</span>
+        </a>
+      </div>
+    </section>
+
+  </div>
+</Layout>
+
+<style>
+  .container { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  .hero { padding: 80px 0 64px; }
+  .eyebrow { font-size: 12px; color: #999; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 20px; }
+  h1 { font-size: 36px; font-weight: 500; line-height: 1.2; color: #111; margin-bottom: 20px; }
+  .intro { font-size: 16px; color: #555; line-height: 1.75; max-width: 560px; margin-bottom: 32px; }
+  .cta { display: flex; gap: 12px; }
+  .btn-primary { font-size: 13px; padding: 9px 20px; border-radius: 6px; background: #111; color: #fff; font-weight: 500; }
+  .btn-primary:hover { background: #333; }
+  .btn-secondary { font-size: 13px; padding: 9px 20px; border-radius: 6px; border: 1px solid #e5e5e5; color: #555; }
+  .btn-secondary:hover { border-color: #ccc; color: #111; }
+  hr { border: none; border-top: 1px solid #f0f0f0; margin: 0; }
+  .section-label { font-size: 11px; color: #bbb; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 20px; }
+  .impact { padding: 40px 0; }
+  .impact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 24px; }
+  .impact-item { display: flex; flex-direction: column; gap: 6px; }
+  .impact-number { font-size: 22px; font-weight: 500; color: #111; }
+  .impact-desc { font-size: 13px; color: #888; line-height: 1.5; }
+  .skills-section { padding: 40px 0; }
+  .skills { display: flex; flex-wrap: wrap; gap: 8px; }
+  .skill { font-size: 12px; color: #555; background: #f7f7f7; padding: 5px 12px; border-radius: 999px; border: 1px solid #efefef; }
+  .writing { padding: 40px 0 64px; }
+  .posts { display: flex; flex-direction: column; }
+  .post { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; border-bottom: 1px solid #f5f5f5; color: #111; }
+  .post:hover .post-title { color: #555; }
+  .post-title { font-size: 14px; transition: color 0.15s; }
+  .post-meta { font-size: 12px; color: #bbb; white-space: nowrap; margin-left: 16px; }
+</style>

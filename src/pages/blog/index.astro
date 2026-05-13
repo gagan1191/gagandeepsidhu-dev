@@ -1,0 +1,55 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { getCollection } from 'astro:content';
+
+const posts = await getCollection('blog');
+const sorted = posts.sort((a, b) =>
+  new Date(b.data.date).getTime() - new Date(a.data.date).getTime()
+);
+---
+
+<Layout title="Blog" description="Writing on platform engineering, AWS, Kubernetes, and cloud infrastructure.">
+  <div class="container">
+    <section class="header">
+      <p class="eyebrow">Blog</p>
+      <h1>Writing</h1>
+      <p>Thoughts on platform engineering, AWS infrastructure, cloud cost optimization, and AI tooling.</p>
+    </section>
+
+    <hr />
+
+    <section class="posts">
+      {sorted.map(post => (
+        <a
+          href={post.data.external ?? `/blog/${post.id}`}
+          target={post.data.external ? '_blank' : '_self'}
+          rel="noopener"
+          class="post"
+        >
+          <div>
+            <p class="post-title">{post.data.title}</p>
+            <p class="post-desc">{post.data.description}</p>
+          </div>
+          <span class="post-date">
+            {new Date(post.data.date).toLocaleDateString('en-US', { month: 'short', year: 'numeric' })}
+          </span>
+        </a>
+      ))}
+    </section>
+  </div>
+</Layout>
+
+<style>
+  .container { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  .header { padding: 80px 0 56px; }
+  .eyebrow { font-size: 12px; color: #999; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 16px; }
+  h1 { font-size: 28px; font-weight: 500; color: #111; margin-bottom: 16px; }
+  .header p { font-size: 15px; color: #888; line-height: 1.7; }
+  hr { border: none; border-top: 1px solid #f0f0f0; }
+  .posts { padding: 8px 0 72px; }
+  .post { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; padding: 24px 0; border-bottom: 1px solid #f5f5f5; color: #111; text-decoration: none; }
+  .post:hover .post-title { color: #555; }
+  .post-title { font-size: 15px; font-weight: 500; margin-bottom: 6px; transition: color 0.15s; }
+  .post-desc { font-size: 13px; color: #888; line-height: 1.5; }
+  .post-date { font-size: 12px; color: #bbb; white-space: nowrap; padding-top: 3px; }
+</style>
